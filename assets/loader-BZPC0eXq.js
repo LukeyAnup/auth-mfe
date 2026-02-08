@@ -1,0 +1,1 @@
+import{j as r}from"./jsx-runtime-BjG_zV1W.js";import{C as t}from"./CircularProgress-CIoUU09U.js";function a({size:e=40,className:s=""}){return r.jsx("div",{className:`flex items-center justify-center w-full h-[70vh] ${s}`,children:r.jsx(t,{size:e})})}export{a as L};
